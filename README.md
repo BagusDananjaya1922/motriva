@@ -85,7 +85,7 @@ motriva/
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/USERNAME/motriva.git
+git clone https://github.com/BagusDananjaya1922/motriva.git
 cd motriva
 ```
 
